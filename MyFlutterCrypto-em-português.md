@@ -1,6 +1,9 @@
-Read this page in English by clicking [here](https://github.com/tglima/myfluttercrypto/wiki/MyFlutterCrypto-Wiki-in-english).
+**Read this page in English** by clicking [here](https://github.com/tglima/myfluttercrypto/wiki/MyFlutterCrypto-Wiki-in-english).
 
 ***
+## O que é o MyFlutterCrypto?
+
+É uma aplicação multiplataforma que permite criptografar e descriptografar textos de forma simples.
 
 ## Qual a utilidade do MyFlutterCrypto?
 
@@ -69,9 +72,9 @@ Abra um terminal dentro da pasta do aplicativo e digite:
 
 ## Informações para desenvolvedores
 
-Não esqueçam de favoritar esse projeto e me seguir aquin no Github.
-A aplicação utiliza o algoritmo AES para criptografar e descriptografar os textos. Para simplificar o desenvolvimento foi utilizado o pacote [encrypt](https://pub.dev/packages/encrypt).
-Devs, sintam-se a vontade para enviar pull-request de com sugestões, melhorias e correções.
-Encontrou um erro, abra uma (issue)[https://github.com/tglima/myfluttercrypto/issues]
-Como mencionado no arquivo Readme.md o código fonte desta aplicação está sob [Licença MIT](https://github.com/tglima/myfluttercrypto/blob/main/LICENSE), mas sintam-se a vontade para fazer um fork do project. Me convidem depois para conhecer a aplicação de vocês.
+* Não esqueçam de favoritar esse projeto e me seguir aquin no Github.
+* A aplicação utiliza o algoritmo AES para criptografar e descriptografar os textos. Para simplificar o desenvolvimento foi utilizado o pacote [encrypt](https://pub.dev/packages/encrypt).
+* Devs, sintam-se a vontade para enviar pull-request de com sugestões, melhorias e correções.
+* Encontrou um erro, abra uma (issue)[https://github.com/tglima/myfluttercrypto/issues]
+* Como mencionado no arquivo Readme.md o código fonte desta aplicação está sob [Licença MIT](https://github.com/tglima/myfluttercrypto/blob/main/LICENSE), mas sintam-se a vontade para fazer um fork do project. Me convidem depois para conhecer a aplicação de vocês.
 
