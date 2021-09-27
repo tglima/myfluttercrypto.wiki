@@ -1,4 +1,4 @@
-**Leia esta página em português do Brasil** clicando [aqui](https://github.com/tglima/myfluttercrypto/wiki/MyFlutterCrypto-em-portugu%C3%AAs).
+**Leia esta página em português do Brasil** clicando [aqui](https://github.com/tglima/myfluttercrypto/wiki/In%C3%ADcio).
 
 ***
 
