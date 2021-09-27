@@ -1,4 +1,4 @@
-**Read this page in English** by clicking [here](https://github.com/tglima/myfluttercrypto/wiki/MyFlutterCrypto-Wiki-in-english).
+**Read this page in English** by clicking [here](https://github.com/tglima/myfluttercrypto/wiki).
 
 ***
 ## O que é o MyFlutterCrypto?
@@ -17,7 +17,7 @@ Exemplo de texto embaralho, utilizando a palavra chave padrão da aplicação:
 CcTtdGQydi6O9/ZvAN4oiPt4DyzSyMtgP5M7xEakIermDMZSjVc6/nWxAYvxpaL7fTjs9lhPBEZH6CpdJ2VSxg==
 ````
 
-Se desembaralharmos este texto ele ficará assim:
+Ao desembaralharmos este texto ele ficará assim:
 
 ```
 And ye shall know the truth, and the truth shall make you free.
