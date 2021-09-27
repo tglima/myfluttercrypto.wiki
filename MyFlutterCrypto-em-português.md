@@ -35,26 +35,26 @@ Clique no link abaixo correspondente a sua opção:
 ## Problemas conhecidos
 Abaixo estão alguns problemas conhecidos e que serão corrigidos no futuros.
 
-### Aplicação não permite escrever palavras acentuadas
-Esse problema tem relação com o framework Flutter que é usado como base para a aplicação, os desenvolvedores do Flutter já trabalham para corrigir este [problema](https://github.com/flutter/flutter/issues/75510)
+*Aplicação não permite escrever palavras acentuadas*
+Esse problema tem relação com o framework Flutter que é usado como base para a aplicação, os desenvolvedores do Flutter já trabalham para corrigir este [problema](https://github.com/flutter/flutter/issues/75510). Para contornar isso, copie o texto acentuado e cole diretamente na aplicação.
 
-### Opção colar está em inglês
+*Opção colar está em inglês*
 Ao clicar com o botão direito no campo para inserir o texto, a opção referente ao colar está escrito em inglês(paste). Em versões futuras planejo resolver este problema.
 
-### Aplicação não permite mudar para o idioma inglês
+*Aplicação não permite mudar para o idioma inglês*
 No momento ainda não é possível mudar o idioma da aplicação, mas em breve será.
 
-### Não funciona no meu Linux/Desktop
+*Não funciona no meu Linux/Desktop*
 Caso a aplicação não funcione na sua distro Linux tente:
 
-#### Instale as bibliotecas: 
+**Instale as bibliotecas:** 
 Pode ser que você precise instalar as seguintes bibliotecas:
 
 * libgtk-3-0
 * libblkid1
 * liblzma5
 
-#### Verificar permissão: 
+**Verificar permissão:** 
 
 Verifique se o arquivo myfluttercrypto possui permissão de execução, abra a pasta com os arquivos da aplicação e execute o comando abaixo:
 
@@ -63,7 +63,7 @@ ls -l myfluttercrypto
 ```
 Para aprender mais sobre permissões de arquivos e pastas em linux leia este [artigo](https://wiki.archlinux.org/title/File_permissions_and_attributes_(Portugu%C3%AAs)).
 
-#### Execute pelo terminal:
+**Execute pelo terminal:**
 Abra um terminal dentro da pasta do aplicativo e digite:
 
 ```sh
