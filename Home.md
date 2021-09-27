@@ -35,5 +35,54 @@ Currently the application is only available for Windows(64 bits) and Linux(64 bi
 
 ## Known issues
 
+Below are some known issues that will be fixed in the future.
+
+_**Application does not allow writing accented words.**_
+
+This problem is related to the Flutter framework that is used as the basis for the application, the Flutter developers are already working to fix this [problem](https://github.com/flutter/flutter/issues/75510). To get around this, copy the accented text and paste it directly into the application.
+
+_**Paste option is in English**_
+
+When right-clicking in the field to insert the text, the option referring to the paste is written in English (paste).  In future versions I plan to solve this problem.
+
+_**Application does not allow switching to English language**_
+
+At the moment it is not possible to change the language of the application, but soon it will be.
+
+_**Does not work on my Linux/Desktop**_
+
+If the application doesn't work on your Linux distro try:
+
+_**Install the libraries:**_
+
+You may need to install the following libraries:
+
+* libgtk-3-0
+* libblkid1
+* liblzma5
+
+_**Check permission:**_
+
+Check if the file myfluttercrypto has execute permission, open the folder with the application files and run the command below:
+
+```bash
+ls -l myfluttercrypto 
+```
+
+To learn more about linux file and folder permissions read this [article](https://wiki.archlinux.org/title/File_permissions_and_attributes).
+
+_**Run through the terminal:**_
+
+Open a terminal inside the application folder and type:
+
+```sh
+./myfluttercrypto
+```
 
 ## Information for developers
+
+* Don't forget to favorite this project and follow me here on Github.
+* The application uses the AES algorithm to encrypt and decrypt the texts.  To simplify development, the [encrypt](https://pub.dev/packages/encrypt) package was used.
+* Devs, feel free to send a pull-request with suggestions, improvements and fixes.
+* Found an error, open an [issue](https://github.com/tglima/myfluttercrypto/issues)
+* As mentioned in the Readme.md file the source code of this application is under MIT License, but feel free to fork the project.  Invite me later to know your application.
