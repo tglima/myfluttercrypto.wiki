@@ -79,7 +79,7 @@ Abra um terminal dentro da pasta do aplicativo e digite:
 
 ## Informações para desenvolvedores
 
-* Não esqueçam de favoritar esse projeto e me seguir aquin no Github.
+* Não esqueçam de favoritar esse projeto e me seguir aqui no Github.
 * A aplicação utiliza o algoritmo AES para criptografar e descriptografar os textos. Para simplificar o desenvolvimento foi utilizado o pacote [encrypt](https://pub.dev/packages/encrypt).
 * Devs, sintam-se a vontade para enviar pull-request de com sugestões, melhorias e correções.
 * Encontrou um erro, abra uma [issue](https://github.com/tglima/myfluttercrypto/issues)
