@@ -70,6 +70,7 @@ ls -l myfluttercrypto
 Para aprender mais sobre permissões de arquivos e pastas em linux leia este [artigo](https://wiki.archlinux.org/title/File_permissions_and_attributes_(Portugu%C3%AAs)).
 
 **Execute pelo terminal:**
+
 Abra um terminal dentro da pasta do aplicativo e digite:
 
 ```sh
