@@ -34,6 +34,13 @@ Currently the application is only available for Windows(64 bits) and Linux(64 bi
 
 For desktop versions: **No need to install**, unzip the package, click on the executable file and you're done!
 
+### Android Requirements
+* Android 7 or higher
+
+### Desktop Requirements
+* Minimum resolution of 720x480
+
+
 ## Known issues
 
 Below are some known issues that will be fixed in the future.
