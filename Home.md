@@ -30,16 +30,15 @@ Currently the application is only available for Windows(64 bits) and Linux(64 bi
 
 * [Linux Desktop (64 bits)](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211004/myfluttercrypto_linux_x64.tar.gz)
 * [Windows(64 bits) 7,8 e 10](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211004/myfluttercrypto_win_x64.zip)
-* [Android 7 or higher](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211004/myfluttercrypto_android.apk)
-
-For desktop versions: **No need to install**, unzip the package, click on the executable file and you're done!
+* [Android](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211004/myfluttercrypto_android.apk)
 
 ### Android Requirements
 * Android 7 or higher
+* Permission to install apps outside the Google Play
 
 ### Desktop Requirements
 * Minimum resolution of 720x480
-
+* **No need to install**, unzip the package, click on the executable file and you're done!
 
 ## Known issues
 
