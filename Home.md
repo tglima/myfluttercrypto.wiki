@@ -6,9 +6,9 @@
 
 Is a cross-platform application that allows you to encrypt and decrypt texts in a simple way.
 
-## What is the use of MyFlutterCrypto?
-
 ![Screenshot MyFlutterCrypto](https://github.com/tglima/myfluttercrypto/raw/main/docs/images/app_linux_desktop.png)
+
+## What is the use of MyFlutterCrypto?
 
 Quite simply, MyFlutterCrypto uses a keyword to scramble/unscramble the entered text, this keyword can be changed in the application's settings. Without the exact keyword it is not possible to unscramble text that has been scrambled before. Whenever the application is closed, the keyword goes back to its initial value, preventing them from discovering the keyword you use to scramble your texts.
 
@@ -28,26 +28,23 @@ And ye shall know the truth, and the truth shall make you free.
 
 Currently the application is only available for Windows(64 bits) and Linux(64 bits), but a version for Android should be out soon.  Click on the link below corresponding to your option:
 
-* [Linux Desktop (64 bits)](https://github.com/tglima/myfluttercrypto/releases/download/v1.0.20210927/myfluttercrypto_linux_x64.tar.gz)
-* [Windows(64 bits) 7,8 e 10](https://github.com/tglima/myfluttercrypto/releases/download/v1.0.20210927/myfluttercrypto_win_x64.zip)
+* [Linux Desktop (64 bits)](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211004/myfluttercrypto_linux_x64.tar.gz)
+* [Windows(64 bits) 7,8 e 10](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211004/myfluttercrypto_win_x64.zip)
+* [Android 7 or higher](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211004/myfluttercrypto_android.apk)
 
-**No need to install**, unzip the package, click on the executable file and you're done!
+For desktop versions: **No need to install**, unzip the package, click on the executable file and you're done!
 
 ## Known issues
 
 Below are some known issues that will be fixed in the future.
 
-_**Application does not allow writing accented words.**_
+_**I can't find the app in the Google Play Store**_
 
-This problem is related to the Flutter framework that is used as the basis for the application, the Flutter developers are already working to fix this [problem](https://github.com/flutter/flutter/issues/75510). To get around this, copy the accented text and paste it directly into the application.
-
-_**Paste option is in English**_
-
-When right-clicking in the field to insert the text, the option referring to the paste is written in English (paste).  In future versions I plan to solve this problem.
+There are no plans to make the app available in the Google app store yet. Maybe in the future!
 
 _**Application does not allow switching to English language**_
 
-At the moment it is not possible to change the language of the application, but soon it will be.
+At the moment it is not possible to change the language of the application, but soon it will be. If your device's language isn't Portuguese, the app will load in English automatically, there are already plans to make new translations available.
 
 _**Does not work on my Linux/Desktop**_
 
