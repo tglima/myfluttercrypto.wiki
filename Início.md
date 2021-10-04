@@ -5,9 +5,9 @@
 
 É uma aplicação multiplataforma que permite criptografar e descriptografar textos de forma simples.
 
-## Qual a utilidade do MyFlutterCrypto?
-
 ![Screenshot MyFlutterCrypto](https://github.com/tglima/myfluttercrypto/raw/main/docs/images/app_linux_desktop.png)
+
+## Qual a utilidade do MyFlutterCrypto?
 
 De forma bem simples, o MyFlutterCrypto utiliza uma palavra chave para embaralhar/desembaralhar o texto informado, essa palavra chave pode ser alterada nas configurações da aplicação. Sem a palavra chave exata não é possível desembaralhar o texto que foi embaralhado antes. Sempre que a aplicação é fechada a palavra chave volta para seu valor inicial, impedindo assim que descubram a palavra chave que você usa para embaralhar seus textos.
 
@@ -24,28 +24,25 @@ And ye shall know the truth, and the truth shall make you free.
 ```
 
 ## Onde baixar?
-Atualmente a aplicação está disponível apenas para Windows(64 bits) e Linux(64 bits), mas em breve deve sair uma versão para Android. 
+Atualmente a aplicação está disponível para Windows(64 bits), Linux(64 bits) e Android. 
 Clique no link abaixo correspondente a sua opção: 
 
-* [Linux Desktop (64 bits)](https://github.com/tglima/myfluttercrypto/releases/download/v1.0.20210927/myfluttercrypto_linux_x64.tar.gz) 
-* [Windows(64 bits) 7,8 e 10](https://github.com/tglima/myfluttercrypto/releases/download/v1.0.20210927/myfluttercrypto_win_x64.zip)
+* [Linux Desktop (64 bits)](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211004/myfluttercrypto_linux_x64.tar.gz) 
+* [Windows(64 bits) 7,8 e 10](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211004/myfluttercrypto_win_x64.zip)
+* [Android 7 ou superior](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211004/myfluttercrypto_android.apk)
 
-**Não é necessário instalar**, descompacte o pacote, clique no arquivo executável e pronto!
+Para as versões em desktop: **Não é necessário instalar**, descompacte o pacote, clique no arquivo executável e pronto!
 
 ## Problemas conhecidos
 Abaixo estão alguns problemas conhecidos e que serão corrigidos no futuros.
 
-_**Aplicação não permite escrever palavras acentuadas**_
+_**Não encontro o aplicativo na Google Play Store**_
 
-Esse problema tem relação com o framework Flutter que é usado como base para a aplicação, os desenvolvedores do Flutter já trabalham para corrigir este [problema](https://github.com/flutter/flutter/issues/75510). Para contornar isso, copie o texto acentuado e cole diretamente na aplicação.
-
-_**Opção colar está em inglês**_
-
-Ao clicar com o botão direito no campo para inserir o texto, a opção referente ao colar está escrito em inglês(paste). Em versões futuras planejo resolver este problema.
+Ainda não existem planos de disponibilizar a aplicação na loja de aplicativos da Google. Talvez no futuro!
 
 _**Aplicação não permite mudar para o idioma inglês**_
 
-No momento ainda não é possível mudar o idioma da aplicação, mas em breve será.
+No momento ainda não é possível mudar o idioma da aplicação, mas em breve será. Caso o idioma do seu dispositivo não seja português, a aplicação será carregada em inglês automaticamente, já existem planos de disponibilizar novas traduções.
 
 _**Não funciona no meu Linux/Desktop**_
 
