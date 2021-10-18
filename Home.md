@@ -28,9 +28,9 @@ And ye shall know the truth, and the truth shall make you free.
 
 Currently the application is only available for Windows(64 bits) and Linux(64 bits), but a version for Android should be out soon.  Click on the link below corresponding to your option:
 
-* [Linux Desktop (64 bits)](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211004/myfluttercrypto_linux_x64.tar.gz)
-* [Windows(64 bits) 7,8 e 10](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211004/myfluttercrypto_win_x64.zip)
-* [Android](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211004/myfluttercrypto_android.apk)
+* [Linux Desktop (64 bits)](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211017/myfluttercrypto_linux_x64.tar.gz)
+* [Windows(64 bits) 7,8 e 10](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211017/myfluttercrypto_win_x64.zip)
+* [Android](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211017/myfluttercrypto_android.apk)
 
 ### Android Requirements
 * Android 7 or higher
