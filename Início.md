@@ -26,10 +26,9 @@ And ye shall know the truth, and the truth shall make you free.
 ## Onde baixar?
 Atualmente a aplicação está disponível para Windows(64 bits), Linux(64 bits) e Android. 
 Clique no link abaixo correspondente a sua opção: 
-
-* [Linux Desktop Flatpak Package](https://flathub.org/apps/details/com.github.tglima.Myfluttercrypto)
-* [Linux Desktop (64 bits)]
-(https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211018/myfluttercrypto_linux_x64.tar.gz)
+* Linux Desktop (64 bits)
+  * [Flatpak Package](https://flathub.org/apps/details/com.github.tglima.Myfluttercrypto)
+  * [tar.gz](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211018/myfluttercrypto_linux_x64.tar.gz)
 * [Windows(64 bits) 7,8 e 10](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211018/myfluttercrypto_win_x64.zip)
 * [Android](https://github.com/tglima/myfluttercrypto/releases/download/MyFlutterCrypto_1.0.20211018/myfluttercrypto_android.apk)
 
